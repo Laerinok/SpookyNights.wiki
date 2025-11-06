@@ -16,7 +16,7 @@ This guide details all available options in the SpookyNights mod configuration f
 `Version`
 *   **Type**: `Text`
 *   **Description**: Internal configuration version. **Do not modify this value.** It is used by the mod to manage configuration updates.
-*   **Default**: `"1.3.0"`
+*   **Default**: `"1.0.0"`
 
 `EnableCandyLoot`
 *   **Type**: `true/false`
